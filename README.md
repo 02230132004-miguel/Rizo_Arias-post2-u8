@@ -1,4 +1,4 @@
-# Carreño Post2 U8 — Flutter DevTools, Isolates y Firebase Performance
+# Rizo Post2 U8 — Flutter DevTools, Isolates y Firebase Performance
 
 Aplicación Flutter desarrollada para la **Unidad 8 Post-Contenido 2: Rendimiento, Optimización y Experiencia Fluida** de la asignatura Aplicaciones Móviles — Ingeniería de Sistemas, Universidad de Santander (UDES) 2026.
 
