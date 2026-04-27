@@ -21,7 +21,7 @@ La app procesa un catálogo de 1000 productos en JSON, permitiendo evidenciar pr
 
 1. Clona el repositorio:
 ```bash
-git clone https://github.com/Johan09CD/Carre-o-post2-u8-Apps
+git clone https://github.com/02230132004-miguel/Rizo_Arias-post2-u8
 ```
 
 2. Instala las dependencias:
